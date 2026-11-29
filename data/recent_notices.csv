@@ -92,7 +92,7 @@ IN,"Matthew Warren, LLC",2026-11-12,99,"Matthew Warren, LLC2026-11-12"
 NY,"ThreeC Logistics, LLC.",2026-11-11,78,"ThreeC Logistics, LLC.2026-11-11"
 CA,"TJX Companies, Inc. dba T.J.Maxx",2026-11-10,62,"TJX Companies, Inc. dba T.J.Maxx2026-11-10"
 CA,"TJX Companies, Inc. dba T.J. Maxx",2026-11-10,77,"TJX Companies, Inc. dba T.J. Maxx2026-11-10"
-KS,General Motors,2026-11-10,N/A,General Motors2026-11-10
+KS,General Motors,2026-11-10,506,General Motors2026-11-10
 CA,"Weil, Gotshal & Manges LLP",2026-11-10,78,"Weil, Gotshal & Manges LLP2026-11-10"
 CA,"Weil, Gotshal & Manges LLP",2026-11-10,7,"Weil, Gotshal & Manges LLP2026-11-10"
 CA,"Weil, Gotshal & Manges LLP",2026-11-10,22,"Weil, Gotshal & Manges LLP2026-11-10"
@@ -321,7 +321,7 @@ OR,Bend - Site,2026-10-20,N/A,Bend - Site2026-10-20
 OR,Hood River - Site,2026-10-20,N/A,Hood River - Site2026-10-20
 TN,Pepsi Bottling Group,2026-10-20,N/A,Pepsi Bottling Group2026-10-20
 AL,The Andersons  Inc.,2026-10-20,64,The Andersons  Inc.2026-10-20
-VT,Vermont Information Processing,2026-10-20,N/A,Vermont Information Processing2026-10-20
+VT,Vermont Information Processing,2026-10-20,66,Vermont Information Processing2026-10-20
 TN,Akzo Nobel,2026-10-20,N/A,Akzo Nobel2026-10-20
 TN,General Jackson Showboat,2026-10-20,N/A,General Jackson Showboat2026-10-20
 CA,"Safeway, Inc.",2026-10-20,92,"Safeway, Inc.2026-10-20"
@@ -377,7 +377,7 @@ VA,The Washington Post,2026-10-07,118,The Washington Post2026-10-07
 WA,Starbucks,2026-10-07,N/A,Starbucks2026-10-07
 CA,"Caribou Biosciences, Inc.",2026-10-06,87,"Caribou Biosciences, Inc.2026-10-06"
 NJ,Digital Room LLC,2026-10-06,69,Digital Room LLC2026-10-06
-DE,Fortrex,2026-10-06,N/A,Fortrex2026-10-06
+DE,Fortrex,2026-10-06,145,Fortrex2026-10-06
 CA,"Beachbody, LLC",2026-10-06,80,"Beachbody, LLC2026-10-06"
 OR,Medford Delivery Facility,2026-10-06,N/A,Medford Delivery Facility2026-10-06
 CA,"Kaiser Foundation Hospitals and Kaiser Foundation Health Plan, Inc.",2026-10-05,1,"Kaiser Foundation Hospitals and Kaiser Foundation Health Plan, Inc.2026-10-05"
@@ -838,7 +838,7 @@ IA,Wells Fargo,2026-08-04,N/A,Wells Fargo2026-08-04
 ME,"Host International, Inc.",2026-08-04,102,"Host International, Inc.2026-08-04"
 WA,Zillow Group,2026-08-04,N/A,Zillow Group2026-08-04
 AL,FMC Corporation,2026-08-04,41,FMC Corporation2026-08-04
-AZ,Essendant,2026-08-04,53,Essendant2026-08-04
+AZ,Essendant,2026-08-04,N/A,Essendant2026-08-04
 AL,Biocryst Pharmaceuticals Inc,2026-08-04,47,Biocryst Pharmaceuticals Inc2026-08-04
 CA,"Nutanix, Inc.",2026-08-04,65,"Nutanix, Inc.2026-08-04"
 NY,Federal Express Corporation (Multiple Regions),2026-08-03,32,Federal Express Corporation (Multiple Regions)2026-08-03
@@ -1197,7 +1197,7 @@ JACKSONVILLE, FL, 32216",2026-06-18,10,"Southeast Home Care
 Suite 311
 JACKSONVILLE, FL, 322162026-06-18"
 TN,Smurfit Westrock,2026-06-17,N/A,Smurfit Westrock2026-06-17
-VT,"St. Albans Creamery, LLC",2026-06-17,N/A,"St. Albans Creamery, LLC2026-06-17"
+VT,"St. Albans Creamery, LLC",2026-06-17,81,"St. Albans Creamery, LLC2026-06-17"
 WA,"First Student, Inc.",2026-06-17,N/A,"First Student, Inc.2026-06-17"
 CA,"Comedy Club Oxnard, LLC",2026-06-17,69,"Comedy Club Oxnard, LLC2026-06-17"
 IN,"SIMOS Insourcing Solutions, LLC",2026-06-17,572,"SIMOS Insourcing Solutions, LLC2026-06-17"
@@ -1210,7 +1210,7 @@ CA,"Robinhood Markets, Inc.",2026-06-16,63,"Robinhood Markets, Inc.2026-06-16"
 CA,"Cisco Systems, Inc.",2026-06-16,81,"Cisco Systems, Inc.2026-06-16"
 CA,"Cisco Systems, Inc.",2026-06-16,236,"Cisco Systems, Inc.2026-06-16"
 TN,Pilgrim's Pride Corporation,2026-06-16,N/A,Pilgrim's Pride Corporation2026-06-16
-AZ,"Leona Arizona Employment Group, Inc.",2026-06-16,N/A,"Leona Arizona Employment Group, Inc.2026-06-16"
+AZ,"Leona Arizona Employment Group, Inc.",2026-06-16,66,"Leona Arizona Employment Group, Inc.2026-06-16"
 CA,United Natural Foods West,2026-06-15,11,United Natural Foods West2026-06-15
 HI,Hawaii Coffee Company (Royal Kona Coffee),2026-06-15,N/A,Hawaii Coffee Company (Royal Kona Coffee)2026-06-15
 VA,Vestis Services LLC,2026-06-15,19,Vestis Services LLC2026-06-15
@@ -1240,7 +1240,7 @@ JACKSONVILLE, FL, 322192026-06-10"
 VA,General Dynamics Information Technology ,2026-06-09,174,General Dynamics Information Technology 2026-06-09
 IA,Iowa Department of Management,2026-06-09,N/A,Iowa Department of Management2026-06-09
 HI,Ben Bridge (Pearlridge Store),2026-06-09,N/A,Ben Bridge (Pearlridge Store)2026-06-09
-VT,University of Vermont Health,2026-06-09,N/A,University of Vermont Health2026-06-09
+VT,University of Vermont Health,2026-06-09,142,University of Vermont Health2026-06-09
 IN,Ryder Integrated Logistics,2026-06-08,76,Ryder Integrated Logistics2026-06-08
 TN,WK Kellogg Co,2026-06-08,N/A,WK Kellogg Co2026-06-08
 WA,"Lavish Roots, Inc.",2026-06-08,N/A,"Lavish Roots, Inc.2026-06-08"
@@ -1368,7 +1368,7 @@ MO,Unknown,2026-06-05,107,Unknown2026-06-05
 VA,Parkhurst Dining LLC (Randolph Macon College Site),2026-06-05,80,Parkhurst Dining LLC (Randolph Macon College Site)2026-06-05
 IA,Whirlpool Corporation,2026-06-04,N/A,Whirlpool Corporation2026-06-04
 WA,SMBC Manubank,2026-06-04,N/A,SMBC Manubank2026-06-04
-AZ,SMBC MANUBANK,2026-06-04,N/A,SMBC MANUBANK2026-06-04
+AZ,SMBC MANUBANK,2026-06-04,12,SMBC MANUBANK2026-06-04
 VA,SMBC Manubank,2026-06-04,6,SMBC Manubank2026-06-04
 CA,"St. Vincent de Paul Society of Lane County, Inc.",2026-06-03,8,"St. Vincent de Paul Society of Lane County, Inc.2026-06-03"
 CA,"Quizlet, Inc.",2026-06-03,79,"Quizlet, Inc.2026-06-03"
@@ -1400,7 +1400,7 @@ CA,"Off Duty Officers, Inc. (123 35th St.)",2026-06-02,2,"Off Duty Officers, Inc
 CA,"Off Duty Officers, Inc. (3333 National Ave.)",2026-06-02,2,"Off Duty Officers, Inc. (3333 National Ave.)2026-06-02"
 CA,"Off Duty Officers, Inc. (1250 Delevan Dr.)",2026-06-02,5,"Off Duty Officers, Inc. (1250 Delevan Dr.)2026-06-02"
 CA,"Off Duty Officers, Inc. (8 Crestwood Rd.)",2026-06-02,1,"Off Duty Officers, Inc. (8 Crestwood Rd.)2026-06-02"
-ME,SP+ Parking,2026-06-02,100,SP+ Parking2026-06-02
+ME,SP+ Parking,2026-06-02,N/A,SP+ Parking2026-06-02
 CA,"Off Duty Officers, Inc. (1081-1139 South Mission Rd.)",2026-06-02,2,"Off Duty Officers, Inc. (1081-1139 South Mission Rd.)2026-06-02"
 CA,"Off Duty Officers, Inc. (262 North El Camino Real)",2026-06-02,3,"Off Duty Officers, Inc. (262 North El Camino Real)2026-06-02"
 CA,"Off Duty Officers, Inc. (4058 Willows Rd.)",2026-06-02,1,"Off Duty Officers, Inc. (4058 Willows Rd.)2026-06-02"
@@ -1466,7 +1466,7 @@ CA,Centria Autism,2026-05-29,48,Centria Autism2026-05-29
 CA,"Sunrise Brands, Warehousing Facility LLC",2026-05-29,83,"Sunrise Brands, Warehousing Facility LLC2026-05-29"
 CA,Acumen LLC & The SPHERE,2026-05-28,11,Acumen LLC & The SPHERE2026-05-28
 NJ,IPIC Theaters,2026-05-28,97,IPIC Theaters2026-05-28
-VT,Franklin Foods,2026-05-28,N/A,Franklin Foods2026-05-28
+VT,Franklin Foods,2026-05-28,99,Franklin Foods2026-05-28
 CA,Acumen LLC & The SPHERE,2026-05-28,58,Acumen LLC & The SPHERE2026-05-28
 NY,"IPIC Theaters, LLC.",2026-05-28,58,"IPIC Theaters, LLC.2026-05-28"
 OR,PacificSource - Salem,2026-05-27,N/A,PacificSource - Salem2026-05-27
@@ -1975,7 +1975,7 @@ CA,YMCA Arellanes Junior High,2026-04-17,4,YMCA Arellanes Junior High2026-04-17
 CA,"Best Formulations PC, LLC",2026-04-17,32,"Best Formulations PC, LLC2026-04-17"
 CA,YMCA Tunnel Elementary School,2026-04-17,10,YMCA Tunnel Elementary School2026-04-17
 CA,YMCA Bonita Elementary School,2026-04-17,6,YMCA Bonita Elementary School2026-04-17
-AZ,DLH Solutions,2026-04-17,312,DLH Solutions2026-04-17
+AZ,DLH Solutions,2026-04-17,N/A,DLH Solutions2026-04-17
 CA,"FM Restaurants HQ, LLC",2026-04-17,49,"FM Restaurants HQ, LLC2026-04-17"
 CA,YMCA Oakley Elementary School,2026-04-17,9,YMCA Oakley Elementary School2026-04-17
 CA,YMCA Santa Maria Valley,2026-04-17,7,YMCA Santa Maria Valley2026-04-17
@@ -1989,7 +1989,7 @@ TN,"T-Mobile USA, Inc.",2026-04-16,N/A,"T-Mobile USA, Inc.2026-04-16"
 WA,ZoomCare,2026-04-16,N/A,ZoomCare2026-04-16
 CA,Paramount Skydance Corporation - 1575 N. Gower,2026-04-16,5,Paramount Skydance Corporation - 1575 N. Gower2026-04-16
 TN,Pave It Forward Logistics,2026-04-15,N/A,Pave It Forward Logistics2026-04-15
-AZ,"Marsden Services, LLC",2026-04-15,85,"Marsden Services, LLC2026-04-15"
+AZ,"Marsden Services, LLC",2026-04-15,N/A,"Marsden Services, LLC2026-04-15"
 WA,Snap Inc.,2026-04-15,N/A,Snap Inc.2026-04-15
 CA,Snap Inc.,2026-04-15,247,Snap Inc.2026-04-15
 CA,The Primary School,2026-04-15,147,The Primary School2026-04-15
@@ -1998,7 +1998,7 @@ AL,Serta Mattress Company,2026-04-15,102,Serta Mattress Company2026-04-15
 NY,"Citibank, N.A.",2026-04-14,820,"Citibank, N.A.2026-04-14"
 VA,Central Garden &amp; Pet,2026-04-14,94,Central Garden &amp; Pet2026-04-14
 MO,Unknown,2026-04-14,25,Unknown2026-04-14
-AZ,"The Tendit Group, LLC.",2026-04-14,143,"The Tendit Group, LLC.2026-04-14"
+AZ,"The Tendit Group, LLC.",2026-04-14,N/A,"The Tendit Group, LLC.2026-04-14"
 IN,RESRG Automotive,2026-04-14,266,RESRG Automotive2026-04-14
 NY,"Citigroup Global Markets, Inc.",2026-04-14,58,"Citigroup Global Markets, Inc.2026-04-14"
 IA,UnityPoint Health ,2026-04-14,N/A,UnityPoint Health 2026-04-14
@@ -2064,7 +2064,7 @@ CA,"Aramark Campus, LLC",2026-04-10,49,"Aramark Campus, LLC2026-04-10"
 CA,Mills College Children's School at Northwestern University,2026-04-10,21,Mills College Children's School at Northwestern University2026-04-10
 CA,Phillips 66,2026-04-10,6,Phillips 662026-04-10
 SC,"Industrial Plastics Group, LLC",2026-04-10,74,"Industrial Plastics Group, LLC2026-04-10"
-AZ,VisionQuest National LTD,2026-04-09,203,VisionQuest National LTD2026-04-09
+AZ,VisionQuest National LTD,2026-04-09,N/A,VisionQuest National LTD2026-04-09
 AL,Legacy Supply Chain Operations,2026-04-09,6,Legacy Supply Chain Operations2026-04-09
 CA,Sumisho Air Lease Corporation,2026-04-09,53,Sumisho Air Lease Corporation2026-04-09
 CA,Carnegie Science Institution of Washington,2026-04-09,27,Carnegie Science Institution of Washington2026-04-09
@@ -2229,7 +2229,7 @@ CA,Crittenton (201 W. Amerige Ave),2026-03-27,37,Crittenton (201 W. Amerige Ave)
 KS,Ashley Clinic/Southeast Kansas Mental Health Center,2026-03-27,116,Ashley Clinic/Southeast Kansas Mental Health Center2026-03-27
 CA,Rb Wine Associates LLC dba Rack & Riddle,2026-03-27,32,Rb Wine Associates LLC dba Rack & Riddle2026-03-27
 WA,Starbucks,2026-03-27,N/A,Starbucks2026-03-27
-AZ,"Sinomax East, Inc.",2026-03-26,N/A,"Sinomax East, Inc.2026-03-26"
+AZ,"Sinomax East, Inc.",2026-03-26,89,"Sinomax East, Inc.2026-03-26"
 CA,Welcome Palm Springs LLC dba Riviera Resort & Spa Palm Springs,2026-03-26,233,Welcome Palm Springs LLC dba Riviera Resort & Spa Palm Springs2026-03-26
 RI,"Allied Group, LLC",2026-03-26,154,"Allied Group, LLC2026-03-26"
 CA,"Kay and Associates, Inc.",2026-03-26,103,"Kay and Associates, Inc.2026-03-26"
@@ -2556,7 +2556,7 @@ MIAMI SHORES, FL, 33138",2026-02-27,68,"Professional Course Management II LTD
 MIAMI SHORES, FL, 331382026-02-27"
 CA,Raytheon,2026-02-27,55,Raytheon2026-02-27
 CA,Heritage Bank of Commerce (Remote-San Jose),2026-02-27,12,Heritage Bank of Commerce (Remote-San Jose)2026-02-27
-KS,"First Brands Group, LLC (Horizon Global)",2026-02-27,N/A,"First Brands Group, LLC (Horizon Global)2026-02-27"
+KS,"First Brands Group, LLC (Horizon Global)",2026-02-27,64,"First Brands Group, LLC (Horizon Global)2026-02-27"
 AL,Saddle Creek Logistics Services,2026-02-27,151,Saddle Creek Logistics Services2026-02-27
 IA,CNH Industrial America LLC ,2026-02-27,N/A,CNH Industrial America LLC 2026-02-27
 HI,Alaska Airlines (Hawaiian Airlines),2026-02-27,N/A,Alaska Airlines (Hawaiian Airlines)2026-02-27
@@ -3095,7 +3095,7 @@ OR,Kroger-00035,2026-01-29,N/A,Kroger-000352026-01-29
 OR,Kroger-00040,2026-01-29,N/A,Kroger-000402026-01-29
 OR,Kroger-00063,2026-01-29,N/A,Kroger-000632026-01-29
 OR,Kroger-00075-Prime,2026-01-29,N/A,Kroger-00075-Prime2026-01-29
-AZ,Shell Recharge Solutions,2026-01-29,2,Shell Recharge Solutions2026-01-29
+AZ,Shell Recharge Solutions,2026-01-29,N/A,Shell Recharge Solutions2026-01-29
 OR,Kroger-00090,2026-01-29,N/A,Kroger-000902026-01-29
 OR,Bend Location,2026-01-29,N/A,Bend Location2026-01-29
 OR,Eugene Location,2026-01-29,N/A,Eugene Location2026-01-29
@@ -3177,7 +3177,7 @@ CA,JBT Marel Corporation,2026-01-27,59,JBT Marel Corporation2026-01-27
 CA,Pinterest Inc. (San Francisco),2026-01-27,98,Pinterest Inc. (San Francisco)2026-01-27
 CA,"Schultz Industrial Services, Inc.",2026-01-27,66,"Schultz Industrial Services, Inc.2026-01-27"
 CA,"Catholic Charities, Diocese of San Diego - MG Suite A",2026-01-27,7,"Catholic Charities, Diocese of San Diego - MG Suite A2026-01-27"
-AZ,Benchmark,2026-01-27,65,Benchmark2026-01-27
+AZ,Benchmark,2026-01-27,N/A,Benchmark2026-01-27
 CA,"Western Digital Technologies, Inc.",2026-01-27,47,"Western Digital Technologies, Inc.2026-01-27"
 CA,"Catholic Charities, Diocese of San Diego - MG Suite B",2026-01-27,11,"Catholic Charities, Diocese of San Diego - MG Suite B2026-01-27"
 ME,Gathr Outdoors dba Pride Manufacturing Co LLC,2026-01-27,6,Gathr Outdoors dba Pride Manufacturing Co LLC2026-01-27
@@ -3409,7 +3409,7 @@ CA,Pomona Hospital Medical Center (1798),2026-01-07,108,Pomona Hospital Medical 
 CA,Pomona Hospital Medical Center (1601),2026-01-07,1,Pomona Hospital Medical Center (1601)2026-01-07
 CA,Pomona Hospital Medical Center (300),2026-01-07,4,Pomona Hospital Medical Center (300)2026-01-07
 AZ,GNC Distribution Center,2026-01-07,N/A,GNC Distribution Center2026-01-07
-AZ,Avelo Airlines,2026-01-07,97,Avelo Airlines2026-01-07
+AZ,Avelo Airlines,2026-01-07,N/A,Avelo Airlines2026-01-07
 WA,Tessera,2026-01-06,N/A,Tessera2026-01-06
 CA,Alameda Health System - System Support Center,2026-01-06,18,Alameda Health System - System Support Center2026-01-06
 CA,"Med-Pharmex, Inc.",2026-01-06,130,"Med-Pharmex, Inc.2026-01-06"
