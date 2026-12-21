@@ -2,7 +2,7 @@ name: Matrix WARN Scraper with Slack Alerts
 
 on:
   schedule:
-    # Runs at 14:00 and 190:00 UTC (9am and 2pm EST)
+    # Runs at 14:00 and 19:00 UTC (9am and 2pm EST)
     - cron: '0 14,19 * * *'
   workflow_dispatch:
 
@@ -184,6 +184,26 @@ jobs:
           # 4. DASHBOARD (Strict 2026)
           if all_standardized:
               full_df = pd.concat(all_standardized)
+
+              def normalize_notice_datetime(value):
+                  try:
+                      timestamp = pd.Timestamp(value)
+                  except (TypeError, ValueError, OverflowError):
+                      return pd.NaT
+          
+                  if pd.isna(timestamp):
+                      return pd.NaT
+
+                  if timestamp.tzinfo is not None:
+                      timestamp = timestamp.tz_localize(None)
+
+                  return timestamp
+
+              full_df["Notice Date"] = pd.to_datetime(
+                  full_df["Notice Date"].map(normalize_notice_datetime),
+                  errors="coerce",
+              )
+          
               # Keep the web portal strictly 2026 for the team
               dash_df = full_df[full_df['Notice Date'].dt.year == TARGET_YEAR].copy()
               dash_df = dash_df.sort_values(by='Notice Date', ascending=False)
